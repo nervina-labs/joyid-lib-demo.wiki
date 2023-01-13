@@ -8,7 +8,7 @@ hash_type: type
 
 ### CellDeps
 ```
-tx_hash: 0x25f43b313d2652681cfa52a071efe29507f939b7137d06f149ae3c3026dc10c9
+tx_hash: 0x68777db22145ce8e55014cbfd0d52e7357068451ea539ac7df952a36a9696f02
 index: 0
 dep_type: dep_group
 ```
@@ -16,8 +16,8 @@ dep_type: dep_group
 ## joyid.so
 
 ```
-tx_hash: 0x9472c17bfdac04cb0445ed1da7ff5cf0175d79e1d34b4a6c06af84440cf0fd2b
+tx_hash: 0x323efaebfecc0641c101c240491322da950f1909351c2e7ff4d1bf35e4bc027d
 index: 1,
-data_hash: 0x33638821414b96bed0afa0c2d87105c0ade19713f6139e284f04038993915284
+data_hash: 0x8f6f5f058b8e772363cb4e90656683c3315f0b58284002dfb914109bd816bbfb
 type_id: 0xb2692a8b81a3220a5c7459061c24a59f8deb2009d6930b4fee88e5a817f4873f
 ```
